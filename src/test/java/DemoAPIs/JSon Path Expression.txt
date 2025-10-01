@@ -1,0 +1,28 @@
+//How to write the xpath to asset the data of the json file
+
+        // check the information of a node like: data or support
+        // $.data
+        // $['data']
+
+        //check all the emails in a data node
+        //$['data'][*].email
+
+        //Get the complete info of a array index in the data node
+        //$['data'][1]
+
+        //Get the email info of a array index in the data node
+        //$['data'][1].email
+
+        //want ot check the random indexes on the data node
+        //$['data'][1,5,9]
+
+        //CSS Selectors
+
+        //Get the info of the index 7 in the data node
+        //$.data[?(@id == 7)]
+
+        //Get the info of all the indexes except 7 in the data node
+        //$.data[?(@id != 7)]
+
+        //Get the info of all the indexes greater than 7 in the data node
+        //$.data[?(@id > 7)]
